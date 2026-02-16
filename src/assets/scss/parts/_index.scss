@@ -1,0 +1,40 @@
+.banner {
+  height: 650px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  position: relative;
+  .h1 {
+    max-width: 70%;
+    position: relative;
+    z-index: 3;
+  }
+  &_planet {
+    position: absolute;
+    width: fit-content;
+    height: fit-content;
+    right: 0px;
+    
+   &::after {
+      content: '';
+      background-image: url(../img/main/banner_fon.png);
+      position: absolute;
+     
+      width: 194%;
+      height: 186%;
+      top: -267px;
+      right: -333px;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: contain;
+      z-index: 1;
+    }
+    img {
+        z-index: 2;
+    position: relative;
+    }
+  } 
+}
+.services {
+}

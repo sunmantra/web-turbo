@@ -1,0 +1,69 @@
+/* Переменные для медиа запросов */
+$mobileBreakpoint: 640px;
+$tabletBreakpoint: 900px;
+$smallDesktopBreakpoint: 1200px;
+$notebooksBreakpoint: 1600px;
+
+
+/* Ширина контента */
+:root {
+  --block-padding: 6.3vw;
+	--max-width: calc(100vw - 2 * 6.3vw);
+}
+@media screen and (max-width: $notebooksBreakpoint) {
+  :root {
+    --block-padding: 5vw;
+		--max-width: calc(100vw - 2 * 5vw);
+  }
+}
+@media screen and (max-width: $smallDesktopBreakpoint) {
+  :root {
+    --block-padding: 40px;
+		--max-width: calc(100vw - 2 * 40px);
+  }
+}
+@media screen and (max-width: $mobileBreakpoint) {
+  :root {
+    --block-padding: 20px;
+		--max-width: calc(100vw - 2 * 20px);
+  }
+}
+
+// Animation Time
+$fastAnim: .3s;
+$mediumAnim: .5s;
+$longAnim: .7s;
+
+// Animation timing function
+$animEase: cubic-bezier(0.5, 1, 0.89, 1);
+
+// Margin
+
+// Margin
+:root {
+  --section-margin: 12rem;
+  
+  @media screen and (max-width: $tabletBreakpoint) {
+    --section-margin: 6rem;
+  }
+  
+  @media screen and (max-width: $mobileBreakpoint) {
+    --section-margin: 4rem;
+  }
+}
+
+
+// Color - use CSS variables!
+:root {
+  // Цвета
+  --color-black: #000000;
+  --color-secondary: #575757;
+  --color-orange:#F98032;
+
+  // Шрифты и типографика
+  --font-family-headers: "Montserrat","Open Sans", Arial, sans-serif;
+  --font-family-main: "Montserrat", "PT Sans", Arial, sans-serif;
+
+  --font-size: 1.6rem;
+	//...
+}

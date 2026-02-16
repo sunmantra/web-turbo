@@ -1,0 +1,17 @@
+h1, h2,h3,h4,p, ul,ol{
+    color: #fff;
+
+}
+p, ul,ol{
+  font-family: var(--font-family-main);
+}
+h1,
+.h1 {
+  @include text_h1;
+}
+
+h2,
+.h2 {
+  @include text_h2;
+  
+}

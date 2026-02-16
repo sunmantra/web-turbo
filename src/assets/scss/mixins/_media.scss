@@ -1,0 +1,73 @@
+@import '../utils/variables';
+
+@mixin mobile {
+  @media screen and (max-width: $mobileBreakpoint) {
+    @content;
+  }
+}
+
+@mixin smallTablet {
+  @media screen and (max-width: $smallTabletBreakpoint) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media screen and (max-width: $tabletBreakpoint) {
+    @content;
+  }
+}
+
+@mixin smallDesktop {
+  @media screen and (max-width: $smallDesktopBreakpoint) {
+    @content;
+  }
+}
+
+@mixin notebook {
+  @media screen and (max-width: $notebooksBreakpoint) {
+    @content;
+  }
+}
+
+
+@mixin text_h1 {
+  font-family: var(--font-family-headers);
+  font-weight: 700;
+
+  margin: 0;
+  padding: 0;
+  line-height: 120%;
+  font-size: 64px;
+
+  @include notebook {
+    font-size: 40px;
+  }
+  @include smallDesktop {
+    font-size: 40px;
+  }
+  @include mobile {
+    font-size: 36px;
+  }
+}
+
+@mixin text_h2 {
+  font-family: var(--font-family-headers);
+  font-weight: 700;
+
+  margin-bottom: 64px;
+  padding: 0;
+  line-height: 120%;
+  font-size: 36px;
+
+  @include notebook {
+    font-size: 28px;
+   
+  }
+  @include smallDesktop {
+    font-size: 24px;
+  }
+  @include mobile {
+    margin-bottom: 36px;
+  }
+}
